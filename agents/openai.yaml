@@ -1,0 +1,4 @@
+interface:
+  display_name: "博客调研与英文写作"
+  short_description: "调研官网和同行博客，筛选可溯源的选题并撰写英文文章"
+  default_prompt: "用 $blog-research-writing 调研这个网站和同行博客，并给我一组选题。"
